@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ZynoBites Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>ZynoBites 🍔</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Welcome to ZynoBites</h1>
+  <p>Luxury food experience made for kings 👑</p>
+  <button onclick="showMessage()">Order Now</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p>ZynoBites is a premium restaurant delivering world-class meals with style.</p>
+
+  <div class="ceo">
+    <img src="images/zynobite1.jpg" alt="CEO">
+    <div>
+      <h3>Akala Damilola (Zyno)</h3>
+      <p>Founder & CEO</p>
+      <p>“Food is not just eating, it's an experience.”</p>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu">
+  <h2>Our Menu</h2>
+
+  <div class="menu-container">
+
+    <div class="card">
+      <img src="images/burger.jpg">
+      <h3>Burger</h3>
+      <p>$5</p>
+    </div>
+
+    <div class="card">
+      <img src="images/pizza.jpg">
+      <h3>Pizza</h3>
+      <p>$8</p>
+    </div>
+
+    <div class="card">
+      <img src="images/burger.jpg">
+      <h3>Special Combo</h3>
+      <p>$12</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <h2>Our Services</h2>
+  <div class="service-box">
+    <div>🚚 Fast Delivery</div>
+    <div>🍽️ Dine-in</div>
+    <div>📦 Takeaway</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+
+  <form onsubmit="return submitForm()">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+  <p id="formMsg"></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 ZynoBites. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
